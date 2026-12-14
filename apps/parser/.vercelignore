@@ -1,0 +1,9 @@
+.venv
+__pycache__
+tests
+{tests}
+Dockerfile
+railway.toml
+.dockerignore
+requirements-dev.txt
+pytest.ini
